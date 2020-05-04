@@ -2,4 +2,4 @@
 * [07_exo2_factorielle_ternaire](https://github.com/flabastie/nfa037/wiki/07_exo2_factorielle_ternaire)
 * [07_exo3_produit](https://github.com/flabastie/nfa037/wiki/07_exo3_produit)
 * [07_exo4_puissance](https://github.com/flabastie/nfa037/wiki/07_exo4_puissance)
-* exo5_suiteU
+* [07_exo5_suiteU](https://github.com/flabastie/nfa037/wiki/07_exo5_suiteU)
