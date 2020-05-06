@@ -51,7 +51,7 @@ int main(int argc, const char * argv[]) {
 #include <stdio.h>
 #include <stdlib.h>
 
-**void Permut(int *, int *);**
+void Permut(int *, int *);
 
 int main(int argc, const char * argv[]) {
     int A, B;
