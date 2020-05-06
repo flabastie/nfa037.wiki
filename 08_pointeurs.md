@@ -94,6 +94,7 @@ Q = P+1;
 printf("%d", *P) 
 // affiche le contenu pointé 4 octets après l'adresse en mémoire dans P
 printf ("%d", *(P+1))
-// on décale de 4 octets l'adresse en mémoire dans P puis on affiche le nouveau contenu pointé par P
+// on décale de 4 octets l'adresse en mémoire dans P 
+// puis on affiche le nouveau contenu pointé par P
 printf ("%d", *(++P))
 ```
