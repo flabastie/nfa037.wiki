@@ -73,3 +73,21 @@ void Permut(int* VAR1, int* VAR2)
     *VAR2 = tampon;
 }
 ```
+
+**Opérations sur les pointeurs**
+
+```
+int A = 5;
+int *P = Null;
+int *Q = Null;
+
+P = &A;
+Q = P+1;
+
+// *P est le contenu pointé par P (ici contenu de A)
+// P+1 est l'adresse suivante, décalée de 4 octets (décalage d'un entier)
+// ++P on modifie le pointeur P de 4 octets (car pointeur sur entier)
+// Q=P+1 : Q a en mémoire l'adresse stockée par P décalée de 4 octets
+// Q-P affichera le nombre d'octets séparant les adresses pointées par P et Q
+// printf("%d",*P) affiche le contenu pointé par P
+```
