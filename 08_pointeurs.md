@@ -89,5 +89,7 @@ Q = P+1;
 // ++P on modifie le pointeur P de 4 octets (car pointeur sur entier)
 // Q=P+1 : Q a en mémoire l'adresse stockée par P décalée de 4 octets
 // Q-P affichera le nombre d'octets séparant les adresses pointées par P et Q
-// printf("%d",*P) affiche le contenu pointé par P
+
+// affiche le contenu pointé par P
+printf("%d",*P) 
 ```
