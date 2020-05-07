@@ -213,3 +213,15 @@ int main()
     }
     return 0;
 }
+
+### Pointeurs sur fichier
+
+```
+// création pointeur sur fichier sans pointage
+FILE* fic = NULL;
+// association de Fichier1.txt au pointeur fic
+fic = fopen("Fichier1.txt","a");
+
+// la fonction fopen retourne dans fic l'adresse du début de fichier
+// une fois ce dernier ouvert, et NULL s'il ne peut pas être ouvert
+```
