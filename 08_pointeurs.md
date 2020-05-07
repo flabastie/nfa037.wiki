@@ -227,3 +227,34 @@ fic = fopen("Fichier1.txt","a");
 // la fonction fopen retourne dans fic l'adresse du début de fichier
 // une fois ce dernier ouvert, et NULL s'il ne peut pas être ouvert
 ```
+
+### Gestion de la mémoire
+
+```
+#include<stdio.h> 
+#include<stdlib.h>
+
+int main() {
+    int Nb = 0; 
+    int i ;
+    int* Prix = NULL;
+    printf("Nombre de prix à saisir ? "); scanf("%d", &Nb);
+    
+    if (Nb > 0) 
+    {
+        Prix = malloc (Nb * sizeof(int)); if (Prix != NULL)
+        {
+            for (i = 0 ; i < Nb ; i++)
+            {
+                printf("Prix numéro %d ? \n ", i + 1); 
+                scanf("%d", &Prix[i]);
+            }
+            printf("Prix saisis :\n");
+            for (i = 0 ; i < Nb ; i++) 
+                printf("%d \n", Prix[i]);
+            free(Prix);
+         } 
+    }
+return 0;
+```
+
