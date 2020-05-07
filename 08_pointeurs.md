@@ -175,6 +175,7 @@ return 0;
 
 En C, une chaîne de caractères est un tableau de caractères dont le dernier élément est '\0' (fin de chaîne)
 
+```
 #include <stdio.h>
 #include <stdlib.h>
 
