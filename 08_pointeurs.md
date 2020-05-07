@@ -118,6 +118,7 @@ printf("%d",*(++P));
 #include <stdio.h>
 #include <stdlib.h>
 
+// exemple sans pointeur
 int main()
 {
     int i;
@@ -130,4 +131,43 @@ return 0;
 }
 ```
 
+```
+#include <stdio.h>
+#include <stdlib.h>
+
+// exemple avec pointeur
+int main()
+{
+    int i;
+    float * p;
+    float T[5] = {1.1, 1.2, 1.3, 1.4, 1.5}
+    p=T;
+    // p pointe sur le tableau. Equivalent à p = &T[0]
+    for(i-0; i<5; i++)
+    {
+        printf("%d\t",p[i]);
+    }
+return 0;
+}
+```
+
+```
+#include <stdio.h>
+#include <stdlib.h>
+
+// autre solution avec pointeur
+int main()
+{
+    int i;
+    float *p;
+    float T[5] = {1.1, 1.2, 1.3, 1.4, 1.5}
+    p=T;
+    for(i-0; i<5; i++)
+    {
+        printf("%d\t",*p);
+        p++;
+    }
+return 0;
+}
+```
 
