@@ -98,3 +98,20 @@ printf ("%d", *(P+1))
 // puis on affiche le nouveau contenu pointé par P
 printf ("%d", *(++P))
 ```
+
+**Pointeurs sur des tableaux**
+
+```
+int T[5] = {10,11,12,13,14}
+int *P;
+P = T;
+
+// affiche le contenu de T[0] c'est-à-dire 10
+printf("%d",*P);
+// Affiche le contenu de T[3] (décalage de 3 entiers)
+printf("%d",*(P+3));
+// Affiche le contenu de T[1] (pointeur P est modifié)
+printf("%d",*(++P));
+```
+
+
