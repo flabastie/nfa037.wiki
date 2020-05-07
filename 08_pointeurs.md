@@ -7,14 +7,14 @@ int *P = NULL;
 P = &VAR1;
 ```
 
-**Afficher l'adresse d'une variable**
+### Afficher l'adresse d'une variable
 ```
 printf("%p",&VAR1);
 // %p affiche l'adresse en hexadécimal 
 // %ld affiche en entier long (génère un warning) 
 ```
 
-**Contenu stocké à une adresse donnée par un pointeur**
+### Contenu stocké à une adresse donnée par un pointeur
 
 ```
 int *P1;
@@ -24,7 +24,7 @@ printf("%p",P1);
 printf("%d",*P1);
 ```
 
-**Passage de paramètres par valeurs (sans pointeurs)**
+### Passage de paramètres par valeurs (sans pointeurs)
 ```
 #include <stdio.h>
 #include <stdlib.h>
@@ -74,7 +74,7 @@ void Permut(int* VAR1, int* VAR2)
 }
 ```
 
-**Opérations sur les pointeurs**
+### Opérations sur les pointeurs
 
 ```
 int A = 5;
@@ -99,7 +99,7 @@ printf ("%d", *(P+1))
 printf ("%d", *(++P))
 ```
 
-**Pointeurs sur des tableaux**
+### Pointeurs sur des tableaux
 
 ```
 int T[5] = {10,11,12,13,14}
