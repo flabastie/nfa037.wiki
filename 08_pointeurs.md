@@ -171,3 +171,25 @@ return 0;
 }
 ```
 
+### Pointeurs sur chaînes de caractères
+
+En C, une chaîne de caractères est un tableau de caractères dont le dernier élément est '\0' (fin de chaîne)
+
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int i;
+    // déclaration de la chaîne ch
+    char *ch;
+    // on affecte les 7 caractères suivants à ch
+    ch = "Salut!";
+    for(i=0; ch[i]!='\0'; i++)
+    {
+        printf("%c",ch[i]);
+    }
+    return 0;
+}
+```
+
