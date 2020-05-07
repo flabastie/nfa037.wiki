@@ -238,17 +238,21 @@ int main() {
     int Nb = 0; 
     int i ;
     int* Prix = NULL;
-    printf("Nombre de prix à saisir ? "); scanf("%d", &Nb);
+    printf("Nombre de prix à saisir ? "); 
+    scanf("%d", &Nb);
     
     if (Nb > 0) 
     {
-        Prix = malloc (Nb * sizeof(int)); if (Prix != NULL)
+        Prix = malloc (Nb * sizeof(int)); 
+        if (Prix != NULL)
         {
+            // saisie valeurs tableau Prix
             for (i = 0 ; i < Nb ; i++)
             {
                 printf("Prix numéro %d ? \n ", i + 1); 
                 scanf("%d", &Prix[i]);
             }
+            // affichage valeurs tableau Prix
             printf("Prix saisis :\n");
             for (i = 0 ; i < Nb ; i++) 
                 printf("%d \n", Prix[i]);
