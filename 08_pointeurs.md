@@ -179,6 +179,7 @@ En C, une chaîne de caractères est un tableau de caractères dont le dernier �
 #include <stdio.h>
 #include <stdlib.h>
 
+// exemple sans pointeur
 int main()
 {
     int i;
@@ -194,3 +195,21 @@ int main()
 }
 ```
 
+```
+#include <stdio.h>
+#include <stdlib.h>
+
+// exemple avec pointeur
+int main()
+{
+    int i;
+    // déclaration de la chaîne ch
+    char *ch;
+    // on affecte les 7 caractères suivants à ch
+    ch = "Salut!";
+    for(i=0; i<7; i++)
+    {
+        printf("%c",*ch);
+    }
+    return 0;
+}
