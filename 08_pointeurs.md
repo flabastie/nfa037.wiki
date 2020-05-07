@@ -230,7 +230,7 @@ fic = fopen("Fichier1.txt","a");
 
 ### Gestion de la mémoire
 
-**int* tab = NULL;**
+**int * tab = NULL; **
 ...  
 **tab = malloc(taille * sizeof(int));**
 ...   
