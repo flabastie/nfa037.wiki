@@ -45,7 +45,7 @@ int main(int argc, const char * argv[]) {
 }
 ```
 
-**Passage de paramètres par adresse (pointeurs)**
+### Passage de paramètres par adresse (pointeurs)
 
 ```
 #include <stdio.h>
@@ -99,7 +99,7 @@ printf ("%d", *(P+1))
 printf ("%d", *(++P))
 ```
 
-### Pointeurs sur des tableaux
+### Pointeurs sur tableaux
 
 ```
 int T[5] = {10,11,12,13,14}
@@ -112,6 +112,22 @@ printf("%d",*P);
 printf("%d",*(P+3));
 // Affiche le contenu de T[1] (pointeur P est modifié)
 printf("%d",*(++P));
+```
+
+```
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int i;
+    float T[5] = {1.1, 1.2, 1.3, 1.4, 1.5}
+    for(i-0; i<5; i++)
+    {
+        printf("%d\t",T[i]);
+    }
+return 0;
+}
 ```
 
 
