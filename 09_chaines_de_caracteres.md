@@ -237,15 +237,13 @@ enum Couleurs {
 Couleurs Color1 = Rouge;
 ```
 
-* Chaque valeur de la liste énumérée correspond à un nombre.   
-* Par défaut et en l'absence de consigne :   
-  Vert vaut 0, Blanc vaut 1, Rouge vaut 2   
-
 ```
 #include <stdio.h>
 #include <stdlib.h>
 
 int main(int argc, const char * argv[]) {
+    // Chaque valeur de la liste énumérée correspond à un nombre.   
+    // Par défaut Vert=0, Blanc=1, Rouge=2   
     enum Couleurs {Vert, Blanc, Rouge};
     enum Couleurs Color1 = Rouge;
     
