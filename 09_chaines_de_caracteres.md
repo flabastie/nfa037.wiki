@@ -67,4 +67,24 @@ Pour afficher une chaîne de caractères on peut soit utiliser :
 * Le format %s pour afficher la chaîne d'un coup
 * Le format %c avec une boucle for qui va afficher tous les caractères du tableau
 
+```
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
 
+int main(int argc, const char * argv[]) {
+    char MOT[] = "Essai";
+    int i;
+    printf("Votre mot : %s\n", MOT);
+    for(i=0; i<6; i++)
+    {
+        printf("MOT[%d] : %c\n", i, MOT[i]);
+    }
+    return 0;
+}
+
+// Une chaîne de caractères étant un tableau
+// donc le dernier élément est le symbole de fin de chaîne "\0" ;
+// pas besoin d'envoyer en argument à une fonction la longueur du tableau :
+// le tableau seul suffit
+```
