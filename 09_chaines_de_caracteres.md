@@ -174,6 +174,50 @@ strcat(Ch1,Ch2);
 // Attention à la taille minimale de Ch1 !
 ```
 
+### Structure
 
+```
+// Création de la structure Date
+struct Date { 
+    int jour ;
+    int mois ;
+    int annee ;
+};
+
+// Déclaration de variable date1 de type Date
+struct Date date1;
+```
+
+* Attention : placer un point virgule après accolade fermante
+* Lorsqu'on déclarera une variable de ce type,   
+  il faut ajouter le mot clé "struct" avant sa déclaration   
+* Ne pas confondre création du type et déclaration de la variable
+
+
+```
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(int argc, const char * argv[]) {
+    // structure Date
+    struct Date {
+        int jour;
+        int mois;
+        int annee;
+    };
+    // déclaration de variable date1
+    struct Date date1;
+    
+    printf("Saisir le jour : ");
+    scanf("%d",&date1.jour);
+    printf("Saisir le mois : ");
+    scanf("%d",&date1.mois);
+    printf("Saisir l'année : ");
+    scanf("%d",&date1.annee);
+    
+    printf("Votre jour est : %d/%d/%d\n", date1.jour, date1.mois, date1.annee);
+    return 0;
+}
+```
 
 
