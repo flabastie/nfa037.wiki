@@ -136,6 +136,20 @@ char* strstr("Bonjour","jour");
 // renvoie l'adresse où est trouvée la chaîne "jour"
 ```
 
+_int strcmp(const char* , const char*);_
+
+```
+// compare 2 chaînes de caractères
+// renvoie un entier positif si chaîne 1 arrive avant chaîne 2 par ordre alphabétique
+// retourne 0 si les 2 chaînes sont de taille égale
+
+char Ch1[20] = "lo!";
+char Ch2[5] = "lo!";
+strcmp(Ch1,Ch2);
+// retourne 0
+```
+
+
 
 
 
