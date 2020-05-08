@@ -107,7 +107,7 @@ int main(int argc, const char * argv[]) {
 
 ### Fonctions de bases chaînes de caractères
 
-**int strlen(const char*)**
+_int strlen(const char*)_
 ```
 // renvoie un entier longueur de la chaîne
 // ne tient pas compte du symbole de fin de chaîne
@@ -116,14 +116,14 @@ char Ch1[20] = "Hello!";
 return strlen(Ch1); // renvoie 7
 ```
 
-**char* strchr(char* ch1, int Car);**
+_char* strchr(char* ch1, int Car);_
 ```
 // reçoit une chaine et un caractère à rechercher
 // renvoie un pointeur (adresse) sur 1ère occurence du caractère trouvé
 // renvoie NULL si non trouvé
 ```
 
-**char* strstr(char*, char*);**
+_char* strstr(char*, char*);_
 ```
 // reçoit 2 chaînes et renvoie 1 pointeur 
 // sur 1ère occurence de la chaîne 2 trouvée dans chaîne 1
