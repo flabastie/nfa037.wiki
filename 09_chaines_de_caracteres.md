@@ -254,4 +254,17 @@ int main(int argc, const char * argv[]) {
 }
 ```
 
+```
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(int argc, const char * argv[]) {
+    enum Couleurs {Vert='A', Blanc='B', Rouge='C'};
+    enum Couleurs Color1 = Rouge;
+    
+    printf("Numéro de couleur : %c\n", Color1);
+    return 0;
+}
+```
+
 
