@@ -220,4 +220,11 @@ int main(int argc, const char * argv[]) {
 }
 ```
 
+* Une structure nouvellement créée pourra être enregistrée 
+  dans un fichier d'en-tête xxxx.h (header). 
+* Si on ajoute une directive de compilation (#include "xxxx.h") 
+  la structure sera connue du programme C. 
+
+### Les types énumérés
+
 
