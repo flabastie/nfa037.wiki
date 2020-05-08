@@ -278,7 +278,7 @@ for (Jour1=Lundi ; Jour1<=Dimanche; Jour1++) {...
 
 ### Utilisation de l'instruction typedef
 
-* Permet d'alléger le programme en n'utilisant plus 
-  le type struct ou enum pour les déclarations ultérieures. 
+* Permet d'alléger le programme en n'utilisant plus   
+  le type struct ou enum pour les déclarations ultérieures.   
 * typedef permet de donner un autre nom à un type existant ou créé.   
 
