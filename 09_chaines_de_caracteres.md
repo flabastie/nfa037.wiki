@@ -88,3 +88,20 @@ int main(int argc, const char * argv[]) {
 // pas besoin d'envoyer en argument à une fonction la longueur du tableau :
 // le tableau seul suffit
 ```
+
+### Saisie d'une chaîne de caractères
+
+```
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+int main(int argc, const char * argv[]) {
+    char Prenom[30];
+    printf("Quel est votre prénom? : ");
+    scanf("%s",&Prenom);
+    printf("Votre prénom : %s \n", Prenom);
+    return 0;
+}
+```
+
