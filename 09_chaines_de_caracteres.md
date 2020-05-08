@@ -161,7 +161,18 @@ printf("%s",strcpy(Ch1,Ch2));
 // affiche "lo!"
 ```
 
+_char* strcat(char* , char* );_
 
+```
+// concaténation une chaîne 2 après une chaîne 1
+// renvoie le résultat dans chaîne 1
+
+char Ch1[20] = "Hel";
+char Ch2[5] = "lo!";
+strcat(Ch1,Ch2);
+// Ch1 contiendra "Hello!"
+// Attention à la taille minimale de Ch1 !
+```
 
 
 
