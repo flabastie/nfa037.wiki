@@ -140,7 +140,7 @@ _int strcmp(const char* , const char*);_
 
 ```
 // compare 2 chaînes de caractères
-// renvoie un entier positif si chaîne 1 arrive avant chaîne 2 par ordre alphabétique
+// renvoie entier positif si chaîne 1 arrive avant chaîne 2 (ordre alphabétique)
 // retourne 0 si les 2 chaînes sont de taille égale
 
 char Ch1[20] = "lo!";
@@ -149,6 +149,17 @@ strcmp(Ch1,Ch2);
 // retourne 0
 ```
 
+_char* strcpy(char*, const char*);_
+
+```
+// copie une chaîne dans une chaîne
+// écrase le contenu de la chaîne 1
+
+char Ch1[20] = "Hel";
+char Ch2[5] = "lo!";
+printf("%s",strcpy(Ch1,Ch2));
+// affiche "lo!"
+```
 
 
 
