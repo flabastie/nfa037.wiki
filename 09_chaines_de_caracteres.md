@@ -62,3 +62,9 @@ char Chaine[] = "Langage"
   lors de déclaration de la chaîne de caractères.
 * Si l'affectation se réalise plus tard,    
   il faut utiliser une boucle et remplir "les cases du tableau".
+
+Pour afficher une chaîne de caractères on peut soit utiliser : 
+* Le format %s pour afficher la chaîne d'un coup
+* Le format %c avec une boucle for qui va afficher tous les caractères du tableau
+
+
