@@ -227,7 +227,7 @@ int main(int argc, const char * argv[]) {
 
 ### Les types énumérés
 
-Type de données avec liste finie de valeurs possibles pour celui-ci.
+* Type de données avec liste finie de valeurs possibles pour celui-ci.
 
 ```
 enum Couleurs {
@@ -237,8 +237,8 @@ enum Couleurs {
 Couleurs Color1 = Rouge;
 ```
 
-Chaque valeur de la liste énumérée correspond à un nombre.   
-Par défaut et en l'absence de consigne :   
-Vert vaut 0, Blanc vaut 1, Rouge vaut 2   
+* Chaque valeur de la liste énumérée correspond à un nombre.   
+* Par défaut et en l'absence de consigne :   
+  Vert vaut 0, Blanc vaut 1, Rouge vaut 2   
 
 
