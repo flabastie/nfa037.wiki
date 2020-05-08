@@ -46,3 +46,10 @@ int main(int argc, const char * argv[]) {
     return 0;
 }
 ```
+
+### Notion de chaîne de caractères
+
+* Une chaîne de caractères est un tableau de caractères,
+* La chaîne de caractères est composé de symboles et se termine par le symbole de fin de chaîne "\0",
+* Les guillemets " " sont utilisés pour les chaînes de caractères.
+
