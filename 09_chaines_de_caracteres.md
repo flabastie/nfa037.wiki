@@ -227,4 +227,18 @@ int main(int argc, const char * argv[]) {
 
 ### Les types énumérés
 
+Type de données avec liste finie de valeurs possibles pour celui-ci.
+
+```
+enum Couleurs {
+    Vert, Blanc, Rouge
+};
+// création de variable Color1 qui aura la couleur Rouge
+Couleurs Color1 = Rouge;
+```
+
+Chaque valeur de la liste énumérée correspond à un nombre.   
+Par défaut et en l'absence de consigne :   
+Vert vaut 0, Blanc vaut 1, Rouge vaut 2   
+
 
