@@ -123,7 +123,7 @@ _char* strchr(char* ch1, int Car);_
 // renvoie NULL si non trouvé
 
 char* strchr ("Bonjour",'o');
-Renvoie l'adresse de la sous-chaîne où est trouvée le premier 'o'
+// Renvoie l'adresse de la sous-chaîne où est trouvée le premier 'o'
 ```
 
 _char* strstr(char*, char*);_
