@@ -19,3 +19,30 @@ int main(int argc, const char * argv[]) {
     return 0;
 }
 ```
+
+### Purge du flux d'entrée
+
+```
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+int main(int argc, const char * argv[]) {
+    char L1;
+    char L2;
+    char buffer; // pour élimination de la fin de chaine
+    
+    printf("Saisissez une lettre : ");
+    scanf("%c",&L1);
+    scanf("%c",&buffer); // caractère résiduel mis ds variable buffer
+    
+    printf("Saisissez une 2ème lettre : ");
+    scanf("%c",&L2);
+    scanf("%c",&buffer);
+    
+    printf("Lettre 1: %c\n",L1);
+    printf("Lettre 2: %c\n",L2);
+    
+    return 0;
+}
+```
