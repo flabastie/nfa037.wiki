@@ -53,3 +53,12 @@ int main(int argc, const char * argv[]) {
 * Une chaîne de caractères se termine par le symbole de fin de chaîne "\0"  
 * Les guillemets " " sont utilisés pour les chaînes de caractères.
 
+```
+char Chaine[] = "Langage"
+// le caractère de fin de chaîne est ajouté automatiquement
+```
+
+* On ne peut affecter de cette façon qu'en début de programme   
+  lors de déclaration de la chaîne de caractères.
+* Si l'affectation se réalise plus tard,    
+  il faut utiliser une boucle et remplir "les cases du tableau".
