@@ -270,9 +270,8 @@ int main(int argc, const char * argv[]) {
 * On peut boucler sur un énuméré :   
 
 ```
-for (Jour1 = Lundi ; Jour1 <=Dimanche; Jour1++) {...
-// Avec le type énuméré
 Enum Jour{
     Lundi, Mardi, Mercredi, Jeudi, Vendredi, Samedi, Dimanche 
 };
+for (Jour1=Lundi ; Jour1<=Dimanche; Jour1++) {...
 ```
