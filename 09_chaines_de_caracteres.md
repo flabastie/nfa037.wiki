@@ -241,4 +241,17 @@ Couleurs Color1 = Rouge;
 * Par défaut et en l'absence de consigne :   
   Vert vaut 0, Blanc vaut 1, Rouge vaut 2   
 
+```
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(int argc, const char * argv[]) {
+    enum Couleurs {Vert, Blanc, Rouge};
+    enum Couleurs Color1 = Rouge;
+    
+    printf("Numéro de couleur : %d\n", Color1);
+    return 0;
+}
+```
+
 
