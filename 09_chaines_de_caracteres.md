@@ -282,3 +282,27 @@ for (Jour1=Lundi ; Jour1<=Dimanche; Jour1++) {...
   le type struct ou enum pour les déclarations ultérieures.   
 * typedef permet de donner un autre nom à un type existant ou créé.   
 
+```
+// Pour ne plus utiliser le mot "Int" pour le type "Entier"   
+// mais utiliser un type nommé "Entier" :   
+Typedef int Entier;
+Entier Var1;
+```
+
+```
+struct Date { int jour;
+int mois;
+int annee;
+};
+
+// normalement
+struct Date date1;
+
+// maintenant le type Date correspondra à la structure Date
+typedef struct Date Date;
+
+// Déclaration de 2 variables nommées jour1 et jour2 de type Date
+Date jour1, jour2;
+```
+
+
