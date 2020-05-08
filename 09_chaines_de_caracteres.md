@@ -290,9 +290,10 @@ Entier Var1;
 ```
 
 ```
-struct Date { int jour;
-int mois;
-int annee;
+struct Date { 
+   int jour;
+   int mois;
+   int annee;
 };
 
 // normalement
@@ -303,6 +304,20 @@ typedef struct Date Date;
 
 // Déclaration de 2 variables nommées jour1 et jour2 de type Date
 Date jour1, jour2;
+```
+
+```
+Enum Jour{
+   Lundi, Mardi, Mercredi, Jeudi, Vendredi, Samedi, Dimanche 
+};
+
+Typedef enum Jour Jour; 
+// Déclaration de variable de type Jour 
+// qui correspond au type enum Jour
+Jour Aujourdhui;
+
+// On aurait pu écrire :
+Enum { Lundi, Mardi, Mercredi, Jeudi, Vendredi, Samedi, Dimanche } Jour ;
 ```
 
 
