@@ -121,6 +121,9 @@ _char* strchr(char* ch1, int Car);_
 // reçoit une chaine et un caractère à rechercher
 // renvoie un pointeur (adresse) sur 1ère occurence du caractère trouvé
 // renvoie NULL si non trouvé
+
+char* strchr ("Bonjour",'o');
+Renvoie l'adresse de la sous-chaîne où est trouvée le premier 'o'
 ```
 
 _char* strstr(char*, char*);_
