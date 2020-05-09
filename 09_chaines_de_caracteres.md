@@ -311,7 +311,7 @@ Enum Jour{
    Lundi, Mardi, Mercredi, Jeudi, Vendredi, Samedi, Dimanche 
 };
 
-Typedef enum Jour Jour; 
+typedef enum Jour Jour; 
 // Déclaration de variable de type Jour 
 // qui correspond au type enum Jour
 Jour Aujourdhui;
