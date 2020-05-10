@@ -138,18 +138,19 @@ int main(int argc, const char * argv[]) {
 
 ### Notion de fin de fichier avec EOF et feof
 
-La fin d'un fichier est marquée par le symbole EOF (End Of File)   
-La fonction feof permet de rechercher la fin d'un fichier   
-feof(fic) renvoie vraie si fin de fichier atteinte   
+Fin de fichier marquée par symbole EOF (End Of File)   
+Recherche fin de fichier avec feof() 
+feof(fic) => renvoie vraie si fin de fichier atteinte   
 Exemple : while (!feof(fic)) ...    
 
 ### Notion de chemin d'accès
 
-Si l'on ne précise pas son chemin d'accès,    
-le fichier texte devra être placé sur le même disque    
-et dans le même dossier que le programme exécutable.
+Si chemin d'accès non précisé le fichier texte doit être placé    
+sur même disque et dans même dossier que le programme exécutable.
 
 ### Renommer et supprimer des fichiers sur un disque
 
-* int rename(const char* ancienNom, const char* nouveauNom);
-* int remove(const char* fichierASupprimer);
+```
+int rename(const char* ancienNom, const char* nouveauNom);
+int remove(const char* fichierASupprimer);
+```
