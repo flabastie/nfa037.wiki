@@ -20,7 +20,7 @@ int main(int argc, const char * argv[]) {
 }
 ```
 
-### Instruction d'écriture fputs
+### fputs
 
 ```
 #include <stdio.h>
@@ -42,7 +42,7 @@ int main(int argc, const char * argv[]) {
 }
 ```
 
-### Instruction d'écriture fprintf
+### fprintf
 
 ```
 #include <stdio.h>
