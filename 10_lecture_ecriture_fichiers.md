@@ -1,1 +1,24 @@
-10_lecture_ecriture_fichiers
+### Écriture dans un fichier texte
+
+**fputc**
+
+```
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(int argc, const char * argv[]) {
+    FILE* fic = NULL;
+    fic = fopen("Fichier1.txt","a");
+    
+    if(fic != NULL)
+    {
+        fputc('1',fic);
+        fclose(fic);
+        printf("Ecriture ok\n");
+    }
+    else
+        printf("Ouverture impossible\n");
+    return 0;
+}
+```
+
