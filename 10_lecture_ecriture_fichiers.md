@@ -1,4 +1,4 @@
-### Écriture dans un fichier texte : fputc
+### Écriture dans fichier texte : fputc
 
 ```
 #include <stdio.h>
@@ -69,7 +69,7 @@ int main(int argc, const char * argv[]) {
 }
 ```
 
-### Lecture dans un fichier texte : fgetc
+### Lecture dans fichier texte : fgetc
 
 ```
 #include <stdio.h>
@@ -126,7 +126,7 @@ int main(int argc, const char * argv[]) {
 * w (mode écriture ; efface contenu fichier + écrit; le fichier peut ne pas exister)
 * r+ (mode lecture / écriture ) en effaçant l'existant
 
-### Position du curseur dans un fichier texte
+### Position curseur dans fichier texte
 
 * ftell
 * fseek
