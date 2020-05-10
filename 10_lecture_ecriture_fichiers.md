@@ -128,9 +128,28 @@ int main(int argc, const char * argv[]) {
 
 ### Position curseur dans fichier texte
 
-* ftell
-* fseek
-* seek_set
-* seek_end
-* seek_cur
+* ftell : position actuelle du curseur      
+  long ftell (FILE* file);
+* fseek : permet de déplacer le curseur à une position connue   
+  int fseek (FILE* file, long décalage, int postionDebut);
+* seek_set : indique le début du fichier
+* seek_end : indique la fin du fichier
+* seek_cur : indique la position courante dans le fichier
 
+### Notion de fin de fichier avec EOF et feof
+
+La fin d'un fichier est marquée par le symbole EOF (End Of File)   
+La fonction feof permet de rechercher la fin d'un fichier   
+feof(fic) renvoie vraie si fin de fichier atteinte   
+Exemple : while (!feof(fic)) ...    
+
+### Notion de chemin d'accès
+
+Si l'on ne précise pas son chemin d'accès,    
+le fichier texte devra être placé sur le même disque    
+et dans le même dossier que le programme exécutable.
+
+### Renommer et supprimer des fichiers sur un disque
+
+* int rename(const char* ancienNom, const char* nouveauNom);
+* int remove(const char* fichierASupprimer);
