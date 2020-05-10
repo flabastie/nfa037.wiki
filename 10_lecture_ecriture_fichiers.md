@@ -126,3 +126,11 @@ int main(int argc, const char * argv[]) {
 * w (mode écriture ; efface contenu fichier + écrit; le fichier peut ne pas exister)
 * r+ (mode lecture / écriture ) en effaçant l'existant
 
+### Position du curseur dans un fichier texte
+
+* ftell
+* fseek
+* seek_set
+* seek_end
+* seek_cur
+
