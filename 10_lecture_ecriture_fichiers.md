@@ -1,6 +1,4 @@
-### Écriture dans un fichier texte
-
-**fputc**
+### Écriture dans un fichier texte : fputc
 
 ```
 #include <stdio.h>
