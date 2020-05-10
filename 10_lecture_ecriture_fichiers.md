@@ -154,3 +154,26 @@ sur même disque et dans même dossier que le programme exécutable.
 int rename(const char* ancienNom, const char* nouveauNom);
 int remove(const char* fichierASupprimer);
 ```
+
+### Écrire dans un fichier binaire
+
+* mode "wb" pour écrire (données écrasées)
+* "ab" (données sont écrites à la fin du fichier) 
+
+```
+// ouverture et écriture
+Fic = fopen("Essai.bin","wb");
+fwrite(&a, sizeof(int),1,Fic);
+fclose(Fic);
+```
+
+### Lire un fichier binaire
+
+* mode "rb" avec le fopen()
+
+```
+Fic = fopen("Essai.bin","rb");
+fread(&a, sizeof(int),1,Fic);
+```
+
+
