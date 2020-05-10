@@ -121,7 +121,7 @@ int main(int argc, const char * argv[]) {
 
 ### Modes d'ouverture des fichiers
 
-* r (mode lecture ; le fichier doit donc exister !)
+* r (mode lecture ; le fichier doit exister)
 * a (mode écriture ; on écrit à la fin du fichier ; le fichier peut ne pas exister)
 * w (mode écriture ; efface contenu fichier + écrit; le fichier peut ne pas exister)
 * r+ (mode lecture / écriture ) en effaçant l'existant
