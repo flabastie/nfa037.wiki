@@ -95,3 +95,26 @@ int main(int argc, const char * argv[]) {
     return 0;
 }
 ```
+
+### fscanf
+
+```
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(int argc, const char * argv[]) {
+    double V1,V2;
+    FILE* fic = NULL;
+    fic = fopen("Fichier1.txt","r");
+    
+    if (fic != NULL)
+    {
+        fscanf(fic, "%lg %lg", &V1,&V2);
+        fclose (fic);
+    } else
+        printf("Ouverture impossible\n");
+    
+    printf("%lg\t%lg \n", V1,V2);
+    return 0;
+}
+```
