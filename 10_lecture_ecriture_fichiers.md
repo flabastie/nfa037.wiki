@@ -20,3 +20,24 @@ int main(int argc, const char * argv[]) {
 }
 ```
 
+### Instruction d'écriture fputs
+
+```
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(int argc, const char * argv[]) {
+    FILE* fic = NULL;
+    fic = fopen("Fichier1.txt","w");
+    
+    if(fic != NULL)
+    {
+        fputs("Premiere ecriture dans un fichier",fic);
+        fclose(fic);
+        printf("Ecriture ok\n");
+    }
+    else
+        printf("Ouverture impossible\n");
+    return 0;
+}
+```
