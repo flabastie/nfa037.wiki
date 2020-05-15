@@ -33,4 +33,7 @@ On alloue de la mémoire pour la création du pointeur debut.
 
 ### Exemple 1
 
-On souhaite créer la liste chaînée suivante : 
+On souhaite créer la liste chaînée suivante et l'afficher : 
+
+![liste_chain3](https://github.com/flabastie/nfa037/blob/master/00_infos/img/liste_chain3.png)
+
