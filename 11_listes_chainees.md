@@ -49,7 +49,8 @@ int main(int argc, const char * argv[]) {
         int valeur;
         Maillon *suivant;
     };
-    // création d'un maillon nommé élément et pointeur nommé debut pointant sur un maillon
+    // création d'un maillon nommé élément 
+    // et pointeur nommé debut pointant sur un maillon
     Maillon *element = malloc(sizeof(*element));
     Maillon *debut;
     debut = NULL;
