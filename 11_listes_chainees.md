@@ -22,3 +22,15 @@ struct Maillon
     Maillon *suivant; 
 }
 ```
+
+### Création de la liste
+
+```
+Maillon *debut = malloc(sizeof(*debut));
+```
+On crée un pointeur *debut pointant sur un maillon;    
+On alloue de la mémoire pour la création du pointeur debut.   
+
+### Exemple 1
+
+On souhaite créer la liste chaînée suivante : 
