@@ -68,9 +68,7 @@ int main(int argc, const char * argv[]) {
 }
 ```
 
-### Exemple 2
-
-Insertion en début de liste
+### Exemple 2 - Insertion en début de liste
 
 Séquence pour un insérer un maillon par le haut :
 * Créer un nouveau maillon
