@@ -67,3 +67,13 @@ int main(int argc, const char * argv[]) {
     return 0;
 }
 ```
+
+### Exemple 2
+
+Insertion en début de liste
+
+Séquence pour un insérer un maillon par le haut :
+* Créer un nouveau maillon
+* Accrocher la liste existante à la suite du nouveau maillon
+* Remonter le pointeur de tête de liste sur le nouveau maillon
+
