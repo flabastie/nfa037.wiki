@@ -114,3 +114,10 @@ int main() {
     return 0;
 }
 ```
+
+### Exemple 3 - Insertion en fin de liste
+
+Séquence pour un insérer un maillon par le bas:   
+* Créer un nouveau maillon,
+* Se déplacer en fin de liste,
+* Insérer le maillon.
