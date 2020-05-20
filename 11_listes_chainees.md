@@ -231,3 +231,6 @@ int main() {
     printf("NULL\n");
 }
 ```
+
+### Exemple 5 - Fonction d'affichage non récursive
+
