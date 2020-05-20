@@ -383,4 +383,5 @@ void Affiche(Maillon *liste)
         Affiche(liste->suivant);
         return;
     }
-}```
+}
+```
