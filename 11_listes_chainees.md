@@ -282,4 +282,47 @@ void Affiche(Maillon *liste)
     printf("NULL\n");
 }
 
+### Exemple 6 - Affichage récursif
+
+```
+#include <stdio.h>
+#include <stdlib.h>
+
+typedef struct Maillon Maillon;
+struct Maillon {
+    int valeur;
+    Maillon *suivant;
+};
+// Prototype de la fonction affiche
+void Affiche (Maillon *);
+
+int main(int argc, const char * argv[]) {
+    int i;
+    Maillon *maListe ;
+    Maillon *element = malloc(sizeof(*element));
+    element->valeur = 0;
+    element->suivant=NULL;
+    maListe = element;
+    
+    for (i=1; i<4;i++) {
+        Maillon *element = malloc(sizeof(*element));
+        element->valeur = i;
+        element->suivant = NULL;
+        element->suivant = maListe;
+        maListe = element;
+    }
+    Affiche(maListe);
+   
+    return 0;
+ }
+
+void Affiche(Maillon *liste)
+{
+    if (liste == NULL)
+        printf("NULL\n");
+    else {
+        printf("%d -> ", liste->valeur);
+        Affiche(liste->suivant);
+    }
+}
 ```
