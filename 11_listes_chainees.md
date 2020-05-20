@@ -327,3 +327,6 @@ void Affiche(Maillon *liste)
     }
 }
 ```
+
+### Exemple 7 - Fonction insertion début
+
