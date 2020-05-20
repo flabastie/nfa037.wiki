@@ -385,3 +385,5 @@ void Affiche(Maillon *liste)
     }
 }
 ```
+### Exemple 8 - Fonction Suppression premier maillon
+
