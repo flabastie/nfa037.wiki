@@ -174,3 +174,6 @@ int main(int argc, const char * argv[]) {
     return 0;
 }
 ```
+
+### Exemple 4 - Suppression d'un maillon en début de liste
+
