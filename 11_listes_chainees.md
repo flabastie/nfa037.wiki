@@ -281,6 +281,7 @@ void Affiche(Maillon *liste)
     }
     printf("NULL\n");
 }
+```
 
 ### Exemple 6 - Affichage récursif
 
