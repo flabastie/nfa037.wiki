@@ -48,3 +48,24 @@ delete [ ] Tab;
 
 ```
 
+### Exemple 1 - do while
+
+```
+#include <iostream>
+#include <cstdio>
+#include <cstdlib>
+using namespace std;
+
+int main(int argc, const char * argv[]) {
+    int nb;
+    
+    do{
+        cout << "Quel entier voulez-vous saisir ? " << endl;
+        cin >> nb;
+    } while (nb<0);
+    cout << "Vous avez saisi l'entier : " << nb << endl;
+    
+    return 0;
+}
+```
+
