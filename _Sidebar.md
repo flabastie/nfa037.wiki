@@ -9,3 +9,5 @@
 [10_lecture_ecriture_fichiers](https://github.com/flabastie/nfa037/wiki/10_lecture_ecriture_fichiers)
 
 [11_listes_chainees](https://github.com/flabastie/nfa037/wiki/11_listes_chainees)
+
+[12_passage_c_cplusplus](https://github.com/flabastie/nfa037/wiki/12_passage_c_cplusplus)
