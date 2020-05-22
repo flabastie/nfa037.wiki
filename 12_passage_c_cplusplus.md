@@ -8,7 +8,7 @@ printf ("la variable A vaut %d \n" , A);
 cout << "la variable A vaut : "<< A << endl ;
 
 // ou bien
-cout<<"la variable A vaut:"<< A << "\n";
+cout << "la variable A vaut:"<< A << "\n";
 ```
 
 ### scanf est remplacé par cin>>
