@@ -1,6 +1,4 @@
-### 12_passage_c_cplusplus  
-
-entrées/sorties simplifiées
+### printf est remplacé par cout <<
 
 ```
 // c
@@ -11,4 +9,13 @@ cout << "la variable A vaut : "<< A << endl ;
 
 // ou bien
 cout<<"la variable A vaut:"<< A<<"\n";
+```
+
+### scanf est remplacé par cin>>
+
+```
+// c
+scanf ("%d " , &A) ;
+// c++
+cin >> A ;
 ```
