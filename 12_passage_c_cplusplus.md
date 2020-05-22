@@ -69,3 +69,82 @@ int main(int argc, const char * argv[]) {
 }
 ```
 
+### Exemple 2 - test conditionnel
+
+```
+#include <iostream>
+#include <cstdlib>
+#include <cstdio>
+using namespace std;
+
+int max(int a, int b)
+{
+    if(a>b)
+        return a;
+    else
+        return b;
+}
+
+int main(int argc, const char * argv[]) {
+    int x, y;
+    cout << "Saisir l'entier 1 " << endl;
+    cin >> x;
+    
+    do {
+        cout << "Saisir l'entier 2 " << endl;
+        cin >> y;
+    } while (y==x);
+    
+    cout << "Plus grand : " << max(x,y) << "\n";
+    return 0;
+}
+``` 
+
+### Exemple 3 - Fonction & Tableau
+
+```
+#include <iostream>
+#include <cstdlib>
+#include <cstdio>
+#include <vector>
+using namespace std;
+
+int PlusGrand(vector<int> Tab)
+{
+    int Max = Tab[0];
+    if(Tab.size() == 0)
+    {
+        cout << "Tableau vide " << endl;
+        return -1;
+    }
+    
+    for(int i=0; i<Tab.size(); i++)
+        if(Tab[i] > Max)
+            Max = Tab[i];
+    return Max;
+}
+
+vector<int> Saisie(int nb)
+{
+    vector<int> T(nb,0);
+    
+    for(int i=0; i<nb; i++)
+    {
+        cout << "Saisir un entier : ";
+        cin >> T[i];
+    }
+    return T;
+}
+
+int main(int argc, const char * argv[]) {
+    int nb;
+    cout << "Nombre d'entiers dans le tableau ? ";
+    cin >> nb;
+    
+    vector<int> T(nb,0);
+    T=Saisie(nb);
+    cout << "Valeur la plus grande : " << PlusGrand(T) << endl;
+    
+    return 0;
+}
+```
