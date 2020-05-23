@@ -1,5 +1,13 @@
 ### CMake Installation
 
+* Download & installation cmake   
+  https://cmake.org/download/
+
+* Paramètrage du path
+
+* Test version   
+  ```cmake --version```
+
 ### openCV Installation
 
 https://docs.opencv.org/master/d0/db2/tutorial_macos_install.html
