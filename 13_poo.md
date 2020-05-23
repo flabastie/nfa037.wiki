@@ -1,4 +1,4 @@
-### Exemple 01 - classe point
+### Exemple 1 - classe point
 
 ```
 #include <cstdio>
@@ -144,3 +144,32 @@ Les méthodes et variables d'instance "public", sont accessibles à partir de 
 **Protected**   
 Les méthodes et variables d'instance "protected" sont accessibles par toute méthode de la classe ou d'une classe qui lui est dérivée (notion abordée lors du paragraphe sur l'héritage)
 
+### Exemple 3 - getters & setters
+
+```
+#include <iostream>
+using namespace std;
+
+class Entreprise {
+    private: int CA;
+    
+    public:
+    
+    // Setter Set_CA
+    void Set_CA(int New_CA) {
+        CA = New_CA;
+    }
+    // Getter Get_CA
+    int Get_CA() {
+        return CA;
+    }
+    
+}; // fin de classe
+
+int main() {
+    Entreprise Ma_Boite;
+    Ma_Boite.Set_CA(1000000);
+    cout << "Le chiffre d'affaire en euros est de : " << Ma_Boite.Get_CA() << endl;
+    return 0;
+}
+```
