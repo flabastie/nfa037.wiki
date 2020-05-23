@@ -1,5 +1,3 @@
-00_projet
-
 ### CMake Installation
 
 ### openCV Installation
