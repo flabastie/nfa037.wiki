@@ -103,3 +103,31 @@ int main() {
 }
 ```
 
+### Destructeur en C++ et allocation dynamique
+
+Un destructeur est une méthode sans type de retour, commençant par un tilde (~). Le destructeur porte toujours le même nom que la classe et ne comporte pas de paramètre. L'absence de paramètre entraîne qu'un destructeur ne peut donc pas être surchargé : Une classe ne possèdera donc qu'un et un seul destructeur. Au niveau du programme principal ou d'une méthode, le destructeur est appelé par l'instruction delete suivi du nom de l'objet : on n'appelle jamais directement le destructeur.
+
+L'objet, lorsqu'il est instancié possède sa propore zone de mémoire ; lorsqu'on le détruire il conviendra de libérer cette même zone de mémoire. Un destructeur n'est appelé (via l'instruction delete) que pour libérer la mémoire en détruisant un objet créé dynamiquement au départ, avec une instruction de type new().
+L'utilisation de destructeurs permet d'éviter des "fuites de mémoire".
+
+```
+// A insérer éventuellement dans la classe, après le(s) constructeur(s).
+~ Point ()
+{}
+
+// Autre écriture externe à la classe Point : 
+Point :: ~ Point ()
+{}
+
+// Destruction d'un objet Omega 
+Delete Omega ;
+```
+
+### Autre exemple: destruction de tableau
+
+``` 
+int * Tab = new int [100];
+// On détruit un tableau de 100 entiers.
+// le destructeur est appelé 100 fois.
+delete [ ] Tab
+```
