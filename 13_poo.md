@@ -249,3 +249,18 @@ int main() {
     return 0;
 }
 ```
+
+### Compilation séparée
+
+La compilation, on l'a déjà vu, permet de générer un fichier objet (.o) puis l'édition de liens génère un fichier (.out) exécutable par la machine ; sous réserve d'absence d'erreurs.
+Lorsque l'on dispose de plusieurs fichiers sources en parallèle il est possible de les compiler de façon séparée pour générer de multiples fichiers objets. Il faudra ensuite expliciter à l'éditeur de liens quels sont les fichiers objet à lier. Cette technique peut faire gagner du temps en évitant de recompiler des codes sources existants et déjà compilés. Néanmoins, plusieurs difficultés vont apparaitre comme connaître le bon ordre de compilation des codes sources (afin que les variables, fonctions soient bien reconnus par le compilateur) et connaître l'ensemble des fichiers dont aura besoin l'éditeur de liens pour générer l'exécutable.
+
+### Espace de noms
+
+En C++, il est possible de créer des espaces de noms dans lesquels seront encapsulées des données. On pourra alors utiliser des variables, des constantes, des fonctions, des classes de même nom dans des espaces de noms différents ou à l'extérieur de ces derniers sans qu'il y ait pour autant homonymie. On utilisera l'opérateur de portée :: lorsqu'on parlera des variables ou constantes définies dans l'espace de noms.
+
+```
+// Exemple : 
+NameSpace::V2 = 3; 
+// on affecte 3 à la variable V2 de l'espace de noms NameSpace
+```
