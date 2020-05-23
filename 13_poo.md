@@ -191,7 +191,16 @@ Ce programme principal devra néanmoins comporter au tout début une directive
 
 Lors de la précompilation ces fichiers d'en-tête seront ajoutés au programme source et l'ensemble sera compilé pour générer un fichier objet. C'est ce qui est réalisé quand, en début de programme, on écrit des lignes comme: #include <cstdio> ; #include <cstdlib> ; #include <iostream>.
 
+### Classes et programme principal
 
+On prendra l'habitude de séparer le programme principal des classes :
 
+* Un header avec la classe, les variables d'instance et les prototypes des
+méthodes (fichier d'extension .h)
+* Le fichier source C++ avec le corps des fonctions membres et les constructeurs. Ce fichier d'extension.cpp aura le même nom que la classe et fera référence au header grâce à une directive de compilation du type :    
+# include "header.h", en début de programme.
+* Le main() comportera également une directive de compilation du type :    
+# include "header.h"   
+en début de programme.
 
 
