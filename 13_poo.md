@@ -202,7 +202,7 @@ On prendra l'habitude de séparer le programme principal des classes :
   Et référence au header grâce à une directive de compilation du type :   
   ```# include "header.h"```  en début de programme.
 
-* Le main() comportera également une directive de compilation du type :    
+* **main()** comportera également une directive de compilation du type :    
   ```# include "header.h"``` en début de programme.
 
 
