@@ -182,3 +182,16 @@ public static bool Compare (int a , int b)
    return (a==b); 
 }
 ```
+
+### Headers et programmes C++
+
+Il est possible de déclarer des fonctions, des variables dans un fichier d'en-tête (header) séparé (fichier d'extension .h) et d'écrire le programme source C+ + dans un autre fichier d'extension .cpp.
+
+Ce programme principal devra néanmoins comporter au tout début une directive de compilation visant à inclure le fichier d'en- tête (# include) ; 
+
+Lors de la précompilation ces fichiers d'en-tête seront ajoutés au programme source et l'ensemble sera compilé pour générer un fichier objet. C'est ce qui est réalisé quand, en début de programme, on écrit des lignes comme: #include <cstdio> ; #include <cstdlib> ; #include <iostream>.
+
+
+
+
+
