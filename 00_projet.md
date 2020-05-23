@@ -6,7 +6,7 @@
 
 https://docs.opencv.org/master/d0/db2/tutorial_macos_install.html
 
-* Getting the Cutting-edge OpenCV from the Git Repository
+* Getting the Cutting-edge OpenCV from the Git Repository    
 ```git clone https://github.com/opencv/opencv.git```
 
 * Création dossier build_opencv   
