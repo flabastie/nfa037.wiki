@@ -13,5 +13,5 @@ https://docs.opencv.org/master/d0/db2/tutorial_macos_install.html
   mkdir build_opencv   
   cd build_opencv   
 
-* cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_EXAMPLES=ON ../opencv
-* make -j7
+* ```cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_EXAMPLES=ON ../opencv```  
+* ```make -j7```   
