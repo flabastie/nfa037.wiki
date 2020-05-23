@@ -22,3 +22,6 @@
 
 * ```cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_EXAMPLES=ON ../opencv```  
 * ```make -j7```   
+
+* To use OpenCV in your CMake-based projects through find_package(OpenCV)   
+  specify OpenCV_DIR=<path_to_build_or_install_directory> variable. 
