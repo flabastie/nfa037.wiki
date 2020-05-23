@@ -205,4 +205,49 @@ On prendra l'habitude de séparer le programme principal des classes :
 * **main()** comportera également une directive de compilation du type :    
   ```# include "header.h"``` en début de programme.
 
+**Nombre.h** (classe)
+```
+class Nombre{
+    // variables d'instance private:
+    int num;
+    
+    public:
+    // constructeur Nombre
+    Nombre(int n);
+    // Getter getNombre
+    int GetNombre();
+};
+```
 
+**Nombre.cpp**
+
+```
+#include <stdio.h>
+#include "Nombre.h"
+
+//implémentation du constructeur
+Nombre::Nombre(int n): num(n) {}
+
+//implémentation du getter
+int Nombre::GetNombre()
+{
+    return num;
+}
+```
+
+**main.cpp**
+
+```
+#include <iostream>
+#include "Nombre.h"
+using namespace std;
+
+int main() {
+    // Création de l'objet Nb et envoi de 44 au constructeur
+    Nombre Nb(44);
+    
+    // Récupération et affichage de la valeur de Nb grâce au getter
+    cout << Nb.GetNombre() << endl;
+    return 0;
+}
+```
