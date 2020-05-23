@@ -10,7 +10,8 @@
 
 ### openCV Installation
 
-https://docs.opencv.org/master/d0/db2/tutorial_macos_install.html
+* Tutoriel installation   
+  [Doc OpenCV installation](https://docs.opencv.org/master/d0/db2/tutorial_macos_install.html)
 
 * Getting the Cutting-edge OpenCV from the Git Repository    
 ```git clone https://github.com/opencv/opencv.git```
