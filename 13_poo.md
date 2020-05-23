@@ -265,6 +265,8 @@ NameSpace::V2 = 3;
 // on affecte 3 à la variable V2 de l'espace de noms NameSpace
 ```
 
+### Exemple espace de noms 1
+
 ```
 #include <iostream>
 using namespace std;
@@ -291,6 +293,41 @@ int main(){
     
     cout<<"Var2 de l'espace de noms : " << Espace1::Var2 << endl;
     cout<<"Var2 du main() : " << Var2 << endl;
+    
+    return 0;
+}
+```
+
+### Exemple espace de noms 2
+
+```
+#include <iostream>
+using namespace std;
+
+namespace Espace1 {
+    int Var = 10;
+    
+    void F_Espace () {
+        cout<<"Fonction de l'Espace1" << endl;
+    }
+}
+
+namespace Espace2 {
+    int Var = 20;
+    
+    void F_Espace () {
+        cout<<"Fonction de l'Espace2" << endl;
+    }
+}
+
+int main(){
+    cout << "Var de l'Espace1 : " << Espace1::Var << endl;
+    Espace1::F_Espace();
+    cout << endl;
+    
+    cout << "Var de l'Espace2 : " << Espace2::Var << endl;
+    Espace2::F_Espace();
+    cout << endl;
     
     return 0;
 }
