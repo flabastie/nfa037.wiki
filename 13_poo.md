@@ -115,7 +115,7 @@ L'utilisation de destructeurs permet d'éviter des "fuites de mémoire".
 ~ Point ()
 {}
 
-// Autre écriture externe à la classe Point : 
+// Autre écriture externe à la classe Point   
 Point :: ~ Point ()
 {}
 
@@ -127,7 +127,7 @@ Delete Omega ;
 
 ``` 
 int * Tab = new int [100];
-// On détruit un tableau de 100 entiers.
-// le destructeur est appelé 100 fois.
+// On détruit un tableau de 100 entiers
+// le destructeur est appelé 100 fois
 delete [ ] Tab
 ```
