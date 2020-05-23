@@ -195,10 +195,13 @@ Lors de la précompilation ces fichiers d'en-tête seront ajoutés au program
 
 On prendra l'habitude de séparer le programme principal des classes :
 
-* Un header avec classe, variables d'instance et prototypes des méthodes (fichier d'extension .h)
+* header avec classe, variables d'instance et prototypes des méthodes (fichier d'extension .h)
 
-* Le fichier source C++ avec le corps des fonctions membres et les constructeurs.    
-Ce fichier d'extension.cpp aura le même nom que la classe et fera référence au header grâce à une directive de compilation du type :    
+* fichier source C++ avec corps des fonctions membres et les constructeurs.    
+  (Fichier d'extension.cpp et même nom que la classe) 
+  Et référence au header grâce à une directive de compilation du type :    
+  ```# include "header.h"``` , en début de programme.
+
 
 
 
