@@ -132,3 +132,15 @@ int * Tab = new int [100];
 // le destructeur est appelé 100 fois
 delete [ ] Tab
 ```
+
+### Public / Private / Protected
+
+**Private**
+Les méthodes et variables d'instance "private", ne sont accessibles qu'à partir de méthodes appartenant à la même classe. Même le main () ne peut y accéder ! Par défaut, les variables d'instance sont de type "private".
+
+**Public**
+Les méthodes et variables d'instance "public", sont accessibles à partir de méthodes de la classe ou extérieures à la classe.
+
+**Protected**
+Les méthodes et variables d'instance "protected" sont accessibles par toute méthode de la classe ou d'une classe qui lui est dérivée (notion abordée lors du paragraphe sur l'héritage)
+
