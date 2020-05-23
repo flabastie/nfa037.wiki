@@ -173,3 +173,12 @@ int main() {
     return 0;
 }
 ```
+
+### Méthodes statiques et non statiques
+
+```
+public static bool Compare (int a , int b)
+{
+   return (a==b); 
+}
+```
