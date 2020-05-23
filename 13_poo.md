@@ -127,6 +127,7 @@ Delete Omega ;
 
 ``` 
 int * Tab = new int [100];
+
 // On détruit un tableau de 100 entiers
 // le destructeur est appelé 100 fois
 delete [ ] Tab
