@@ -8,7 +8,7 @@
 * Test version   
   ```cmake --version```
 
-### openCV Installation
+### openCV installation
 
 * Tutoriel installation   
   [Doc OpenCV installation](https://docs.opencv.org/master/d0/db2/tutorial_macos_install.html)
@@ -26,7 +26,7 @@
 * To use OpenCV in your CMake-based projects through find_package(OpenCV)   
   specify OpenCV_DIR=<path_to_build_or_install_directory> variable. 
 
-### Opencv installation - brew
+### openCV installation with brew
 
 * brew install opencv   
   openCV est installée dans /usr/local/Cellar/   
