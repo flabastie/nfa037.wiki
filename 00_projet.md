@@ -28,5 +28,5 @@
 
 ### Opencv installation - brew
 
-* francois$ brew install opencv
+* brew install opencv
 * pkg-config --cflags --libs opencv4
