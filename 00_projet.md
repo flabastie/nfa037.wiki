@@ -25,3 +25,8 @@
 
 * To use OpenCV in your CMake-based projects through find_package(OpenCV)   
   specify OpenCV_DIR=<path_to_build_or_install_directory> variable. 
+
+### Opencv installation - brew
+
+* francois$ brew install opencv
+* pkg-config --cflags --libs opencv4
