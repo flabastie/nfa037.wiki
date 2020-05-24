@@ -28,6 +28,9 @@
 
 ### openCV installation with brew
 
+* Tutoriel installation
+https://blog.axopen.com/2019/11/installation-et-utilisation-de-opencv-avec-xcode/
+
 * brew install opencv   
   openCV est installée dans /usr/local/Cellar/   
 * pkg-config --cflags --libs opencv4
