@@ -33,4 +33,10 @@
 * pkg-config --cflags --libs opencv4
 * Dans _Build Settings / Header Search Paths_  
   ```/usr/local/Cellar/opencv/4.3.0_3/include/opencv4```
+* Idem dans _Build Settings / Library Search Paths_  
+  ```/usr/local/Cellar/opencv/4.3.0_3/include/opencv4```
+* Dans _Build Settings / Other Linker Flags_   
+  ajouter résultat de la commande :   
+  ```pkg-config --cflags --libs opencv4```
+
 
