@@ -28,7 +28,8 @@
 
 ### Opencv installation - brew
 
-* brew install opencv
+* brew install opencv   
+  openCV est installée dans /usr/local/Cellar/   
 * pkg-config --cflags --libs opencv4
 * Dans _Build Settings / Header Search Paths_  
   ```/usr/local/Cellar/opencv/4.3.0_3/include/opencv4```
