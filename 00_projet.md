@@ -30,6 +30,6 @@
 
 * brew install opencv
 * pkg-config --cflags --libs opencv4
-* Dans _Header Search Paths_  
+* Dans _Build Settings / Header Search Paths_  
   ```/usr/local/Cellar/opencv/4.3.0_3/include/opencv4```
 
